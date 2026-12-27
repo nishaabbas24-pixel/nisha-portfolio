@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nisha | Personal Portfolio</title>
+
+  <!-- Google Fonts for an elegant, modern look (falls back cleanly if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Link to your existing CSS file -->
+  <link rel="stylesheet" href="style.css/style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <!-- Brand / Logo -->
+      <a href="#home" class="logo">Nisha<span class="logo-dot">.</span></a>
+
+      <!-- Mobile Menu Toggle (Pure CSS - no JavaScript needed) -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+      <label for="menu-toggle" class="menu-btn" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Navigation Links -->
+      <nav class="nav-links">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero">
+      <div class="container hero-container">
+        <!-- Left Side: Introduction Text & Buttons -->
+        <div class="hero-content">
+          <span class="hero-badge">Welcome to my portfolio</span>
+          <h1 class="hero-title">Hello, I'm Nisha</h1>
+          <h2 class="hero-subtitle">BSCS Student &amp; Future Web Developer</h2>
+          <p class="hero-text">
+            I am a Computer Science student currently studying in my 5th semester.
+            I am learning HTML and CSS and enjoy creating beautiful websites and
+            exploring new technologies.
+          </p>
+
+          <!-- Hero Action Buttons -->
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore My Work</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+
+        <!-- Right Side: Profile Image -->
+        <div class="hero-image-wrapper">
+          <div class="hero-image-frame">
+            <img src="new-profile.png" alt="Nisha's Profile" class="profile-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ME & QUICK DETAILS ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get to Know Me</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">
+            My background, passion for web development, and the path I am building in Computer Science.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- About Me Card -->
+          <div class="about-card">
+            <h3 class="about-heading">Hello! My name is Nisha.</h3>
+            <p class="about-text">
+              I am a BS Computer Science student currently studying in my 5th semester.
+              I have a strong interest in web development and modern technology, and I
+              enjoy discovering how well-designed websites bring ideas to life on the
+              screen.
+            </p>
+            <p class="about-text">
+              Right now, I am learning HTML and CSS and practicing every day to write
+              clean, organized code. I like focusing on clear layouts, harmonious
+              colors, and smooth user experiences that look neat across different
+              devices.
+            </p>
+            <p class="about-text">
+              Every small project teaches me something new and helps me build confidence
+              as a beginner. My goal is to keep growing my knowledge and become a
+              professional web developer who creates helpful, attractive, and modern
+              websites.
+            </p>
+          </div>
+
+          <!-- Quick Details Card -->
+          <div class="details-card">
+            <h3 class="details-title">Quick Details</h3>
+            <ul class="details-list">
+              <li class="detail-item">
+                <span class="detail-label">Full Name</span>
+                <span class="detail-value">Nisha</span>
+              </li>
+              <li class="detail-item">
+                <span class="detail-label">Location</span>
+                <span class="detail-value">Pakistan</span>
+              </li>
+              <li class="detail-item">
+                <span class="detail-label">Education</span>
+                <span class="detail-value">BS Computer Science</span>
+              </li>
+              <li class="detail-item">
+                <span class="detail-label">Semester</span>
+                <span class="detail-value">5th Semester</span>
+              </li>
+              <li class="detail-item">
+                <span class="detail-label">Focus</span>
+                <span class="detail-value">Computer Science &amp; Web Development</span>
+              </li>
+              <li class="detail-item">
+                <span class="detail-label">Languages</span>
+                <span class="detail-value">Urdu and English</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION SECTION ================= -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">
+            My current degree program and ongoing academic journey in Computer Science.
+          </p>
+        </div>
+
+        <div class="education-card">
+          <div class="education-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10L12 5 2 10l10 5 10-5z" />
+              <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
+            </svg>
+          </div>
+
+          <div class="education-content">
+            <span class="education-status">Currently Studying</span>
+            <h3 class="education-degree">BS Computer Science (BSCS)</h3>
+
+            <div class="education-meta">
+              <div class="education-meta-item">
+                <span class="meta-label">Degree</span>
+                <span class="meta-value">BS Computer Science (BSCS)</span>
+              </div>
+              <div class="education-meta-item">
+                <span class="meta-label">Semester</span>
+                <span class="meta-value">5th Semester</span>
+              </div>
+              <div class="education-meta-item">
+                <span class="meta-label">Field</span>
+                <span class="meta-value">Computer Science</span>
+              </div>
+            </div>
+
+            <p class="education-journey">
+              My academic journey in Computer Science is helping me develop logical
+              thinking, problem-solving habits, and a deeper understanding of modern
+              technology. As I progress through my 5th semester, I am connecting what
+              I learn in class with hands-on practice in HTML and CSS, steadily working
+              toward my goal of becoming a professional web developer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MY SKILLS SECTION ================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What I'm Learning</span>
+          <h2 class="section-title">My Skills</h2>
+          <p class="section-subtitle">
+            I am a beginner steadily building practical skills in web design and development.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Card 1: HTML -->
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <h3 class="skill-title">HTML</h3>
+            <span class="skill-level">Beginner &bull; Currently Learning</span>
+            <p class="skill-desc">
+              I use HTML to create the clear structure and foundation of webpages.
+              By organizing headings, paragraphs, navigation menus, images, lists,
+              and sections with meaningful tags, I make sure every page is easy to
+              read, well-structured, and ready for styling.
+            </p>
+          </div>
+
+          <!-- Skill Card 2: CSS -->
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+              </svg>
+            </div>
+            <h3 class="skill-title">CSS</h3>
+            <span class="skill-level">Beginner &bull; Currently Learning</span>
+            <p class="skill-desc">
+              I use CSS to design beautiful, clean, and organized websites. I enjoy
+              choosing balanced color palettes, readable fonts, soft shadows, rounded
+              cards, comfortable spacing, and gentle hover effects that give each
+              webpage a polished visual identity.
+            </p>
+          </div>
+
+          <!-- Skill Card 3: Web Development -->
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+            <h3 class="skill-title">Web Development</h3>
+            <span class="skill-level">Beginner &bull; Learning Journey</span>
+            <p class="skill-desc">
+              My web development journey is focused on combining HTML and CSS to build
+              responsive websites that adapt smoothly to mobile, tablet, and desktop
+              screens. I am practicing Flexbox, CSS Grid, and media queries step by
+              step so every layout stays neat and user-friendly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MY PROJECTS SECTION ================= -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">My Practice Work</span>
+          <h2 class="section-title">My Projects</h2>
+          <p class="section-subtitle">
+            Web projects I have built while practicing HTML, CSS, and responsive layout design.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project Card 1: Personal Portfolio Website -->
+          <article class="project-card">
+            <div class="project-visual project-visual-portfolio">
+              <span class="project-number">01</span>
+              <span class="project-badge">Featured Project</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Personal Portfolio Website</h3>
+
+              <div class="project-detail">
+                <h4 class="project-detail-title">Purpose &amp; Design</h4>
+                <p class="project-desc">
+                  Created to introduce myself as a BSCS student and future web developer.
+                  The website uses a soft purple and lavender theme, white rounded cards,
+                  gentle shadows, and clean spacing for an elegant, professional look.
+                </p>
+              </div>
+
+              <div class="project-detail">
+                <h4 class="project-detail-title">Sections Included</h4>
+                <p class="project-desc">
+                  Includes a Home/Hero section, About Me with Quick Details, Education,
+                  My Skills, My Projects, Contact Me, and a clean Footer.
+                </p>
+              </div>
+
+              <div class="project-detail">
+                <h4 class="project-detail-title">What I Learned</h4>
+                <p class="project-desc">
+                  I learned how to organize a complete multi-section webpage, connect an
+                  external stylesheet, display and frame images neatly, style a sticky
+                  navigation bar, and make layouts responsive using Flexbox, CSS Grid,
+                  and media queries.
+                </p>
+              </div>
+
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">Responsive Layout</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 2: My First Website -->
+          <article class="project-card">
+            <div class="project-visual project-visual-first">
+              <span class="project-number">02</span>
+              <span class="project-badge">Learning Project</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">My First Website</h3>
+
+              <div class="project-detail">
+                <h4 class="project-detail-title">About This Project</h4>
+                <p class="project-desc">
+                  One of my earliest beginner learning projects, built to practice turning
+                  basic web ideas into a real webpage using HTML and CSS. It helped me
+                  get comfortable with writing code from scratch.
+                </p>
+              </div>
+
+              <div class="project-detail">
+                <h4 class="project-detail-title">Focus Areas</h4>
+                <p class="project-desc">
+                  Focused on arranging content in a logical order, styling headings and
+                  paragraphs for readability, and applying basic colors, margins, and
+                  padding to make the page look neat.
+                </p>
+              </div>
+
+              <div class="project-detail">
+                <h4 class="project-detail-title">What I Learned</h4>
+                <p class="project-desc">
+                  I learned the core fundamentals of HTML tags, how CSS selectors target
+                  specific elements, how spacing changes the look of a page, and how to
+                  spot and fix small coding mistakes.
+                </p>
+              </div>
+
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">Web Fundamentals</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ME SECTION ================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Connect With Me</span>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-subtitle">
+            Thank you for taking the time to explore my personal portfolio website.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+          </div>
+
+          <div class="contact-content">
+            <h3 class="contact-title">Let's Connect &amp; Grow Together</h3>
+            <p class="contact-text">
+              I am always happy to connect with fellow students, learners, and anyone
+              who shares an interest in computer science, web development, and modern
+              technology. Whether you would like to share helpful learning tips, give
+              feedback on my projects, or simply say hello, I truly appreciate your
+              visit and support as I continue my journey toward becoming a professional
+              web developer.
+            </p>
+          </div>
+
+          <div class="contact-highlights">
+            <div class="contact-highlight">
+              <span class="contact-highlight-label">Name</span>
+              <span class="contact-highlight-value">Nisha</span>
+            </div>
+            <div class="contact-highlight">
+              <span class="contact-highlight-label">Education</span>
+              <span class="contact-highlight-value">BSCS (5th Semester)</span>
+            </div>
+            <div class="contact-highlight">
+              <span class="contact-highlight-label">Location</span>
+              <span class="contact-highlight-value">Pakistan</span>
+            </div>
+          </div>
+
+          <p class="contact-note">
+            Currently focused on learning HTML, CSS, and responsive web design.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p class="footer-brand">Nisha Portfolio</p>
+      <p class="footer-copy">&copy; 2026 Nisha Portfolio</p>
+    </div>
+  </footer>
+  <a href="#home" class="back-to-top">↑ Back to Top</a>
+
+</body>
+</html>
